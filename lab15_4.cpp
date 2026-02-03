@@ -18,4 +18,34 @@ int main(){
 	return 0;
 }
 
-//Do not modify source code above this line
+void shuffle(int &a,int &b,int &c,int &d){
+    int x;
+    for(int i=0 ; i<4 ; i++){
+        int y = rand()%6;
+        if(y == 0){
+            x = a;
+            a = b;
+            b = x;
+        }else if(y == 1){
+            x = a;
+            a = c;
+            c = x;
+        }else if(y == 2){
+            x = a;
+            a = d;
+            d = x;
+        }else if(y == 3){
+            x = b;
+            b = c;
+            c = x;
+        }else if(y == 4){
+            x = b;
+            b = d;
+            d = x;
+        }else if(y == 5){
+            x = c;
+            c = d;
+            d = x;
+        }
+    }
+}
